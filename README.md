@@ -1,37 +1,3 @@
-<!-- # Expense Management System
-
-This project is an expense management system that consists of a Streamlit frontend application and a FastAPI backend server.
-
-
-## Project Structure
-
-- **README.md**: Provides an overview and instructions for the project.
-- **requirements.txt**: Lists the required Python packages.
-- **frontend/**: Contains the Streamlit application code.
-- **backend/**: Contains the FastAPI backend server code.
-- **tests/**: Contains the test cases for both frontend and backend.
-
-
-## Setup Instructions
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/yourusername/expense-management-system.git
-   cd expense-management-system
-   ```
-2. **Install dependencies**:   
-   ```commandline
-    pip install -r requirements.txt
-   ```
-3. **Run the FastAPI server**: 
-   ```commandline
-    uvicorn server:app --reload
-   ```
-4. **Run the Streamlit app**:   
-   ```commandline
-    streamlit run frontend/app.py
-   ``` -->
-
 # Expense Management System
 
 A full-stack Expense Management System built using **FastAPI**, **Streamlit**, and **MySQL**. The application allows users to record daily expenses, track spending patterns, and analyze expenses through interactive dashboards.
@@ -41,10 +7,10 @@ A full-stack Expense Management System built using **FastAPI**, **Streamlit**, a
 ## Features
 
 ### Expense Tracking
-- Add and Update expenses.
+- Add and update expenses.
 - Categorize expenses.
 - Add notes for each transaction.
-- Store data in MySQL database.
+-  Store expense records in a MySQL database.
 
 ### Analytics by Category Dashboard
 - Category-wise expense breakdown.
@@ -62,7 +28,7 @@ A full-stack Expense Management System built using **FastAPI**, **Streamlit**, a
 - MySQL integration for persistent storage.
 
 ### Testing
-- Automated backend and API testing using PyTest.
+- Automated unit and API tests using PyTest for database operations and REST endpoints.
 
 ---
 
@@ -103,7 +69,17 @@ expense-management-system/
 │
 ├── requirements.txt
 └── README.md
+
 ```
+
+## REST API Endpoints
+
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| **GET** | `/expenses/{expense_date}` | Retrieve all expenses for the specified date. |
+| **POST** | `/expenses/{expense_date}` | Add or update expenses for the specified date. |
+| **GET** | `/monthly_summary` | Retrieve month-wise expense totals for analytics. |
+| **POST** | `/analytics_by_category` | Retrieve category-wise expense analysis for a selected date range. |
 
 ---
 
@@ -112,7 +88,7 @@ expense-management-system/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/expense-management-system.git
+git clone https://github.com/nehareddyy03/expense-management-system.git
 cd expense-management-system
 ```
 
@@ -197,7 +173,7 @@ pytest -v
 
 ## Learning Outcomes
 
-This project demonstrates:
+Through this project, I gained hands-on experience in:
 
 - Full-stack Python development
 - REST API development using FastAPI
@@ -210,7 +186,6 @@ This project demonstrates:
 
 ## Author
 
-**Gangumalla Neha Reddy**
+**Neha Reddy**
 
-GitHub: https://github.com/<your-github-username>
 
