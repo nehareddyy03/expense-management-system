@@ -106,6 +106,19 @@ Create a MySQL database:
 
 ```sql
 CREATE DATABASE expense_manager;
+USE expense_manager;
+```
+
+Create the expenses table:
+
+```sql
+CREATE TABLE expenses (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    expense_date DATE NOT NULL,
+    amount DECIMAL(10,2) NOT NULL,
+    category VARCHAR(100) NOT NULL,
+    notes VARCHAR(255)
+);
 ```
 
 Update your database credentials in:
