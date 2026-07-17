@@ -1,6 +1,6 @@
 # Expense Management System
 
-A full-stack Expense Management System built using **FastAPI**, **Streamlit**, and **MySQL**. The application allows users to record daily expenses, track spending patterns, and analyze expenses through interactive dashboards.
+A full-stack Expense Management System built using **FastAPI**, **Streamlit**, and **MySQL**. The application allows users to record daily expenses, track spending patterns, and gain valuable insights through interactive dashboards.
 
 ---
 
@@ -9,8 +9,8 @@ A full-stack Expense Management System built using **FastAPI**, **Streamlit**, a
 ### Expense Tracking
 - Add and update expenses.
 - Categorize expenses.
-- Add notes for each transaction.
--  Store expense records in a MySQL database.
+- Add notes for each expense.
+- Store expense records in a MySQL database.
 
 ### Analytics by Category Dashboard
 - Category-wise expense breakdown.
@@ -49,18 +49,18 @@ A full-stack Expense Management System built using **FastAPI**, **Streamlit**, a
 
 ```text
 expense-management-system/
-|
+│
 ├── backend/
 │   ├── db_helper.py
 │   ├── logging_setup.py
-|   └──server.py
-|
+│   └── server.py
+│
 ├── frontend/
 │   ├── app.py
 │   ├── add_update_ui.py
 │   ├── analytics_by_category.py
 │   └── analytics_by_months.py
-|   
+│  
 ├── tests/
 │   ├── backend/
 │   │   ├── test_server.py
@@ -112,12 +112,13 @@ USE expense_manager;
 Create the expenses table:
 
 ```sql
+
 CREATE TABLE expenses (
     id INT AUTO_INCREMENT PRIMARY KEY,
     expense_date DATE NOT NULL,
-    amount DECIMAL(10,2) NOT NULL,
-    category VARCHAR(100) NOT NULL,
-    notes VARCHAR(255)
+    amount FLOAT NOT NULL,
+    category VARCHAR(255) NOT NULL,
+    notes TEXT
 );
 ```
 
@@ -188,12 +189,12 @@ pytest -v
 
 Through this project, I gained hands-on experience in:
 
-- Full-stack Python development
-- REST API development using FastAPI
-- Frontend development using Streamlit
-- MySQL database integration
-- Testing with Pytest
-- Data analytics and visualization
+- Building a full-stack Python application
+- Building RESTful APIs using FastAPI
+- Developing interactive dashboards using Streamlit
+- Performing CRUD operations using MySQL
+- Writing automated unit and API tests with PyTest
+- Analyzing and visualizing data using Plotly and Matplotlib
 
 ---
 
